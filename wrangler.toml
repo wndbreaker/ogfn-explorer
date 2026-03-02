@@ -15,7 +15,7 @@ binding = "ASSETS"
 
 [[r2_buckets]]
 binding = "R2"
-bucket_name = "r2-bucket"
+bucket_name = "uefn-builds"
 
 # ============================================
 # RATE LIMITING CONFIGURATION
@@ -40,13 +40,13 @@ simple = { limit = 60, period = 60 }
 # D1 database for job history metadata
 [[d1_databases]]
 binding = "METADATA"
-database_name = "r2-manager-metadata"
-database_id = "117f108b-f2f0-46c1-9c15-560d11b0a7dd"
+database_name = "metadata"
+database_id = "21ddada7-7cd5-4aca-9f47-0af12586ce16"
 
 [[routes]]
-pattern = "r2.adamic.tech"
+pattern = "ogfn.files.skidder.pw"
 custom_domain = true
-zone_name = "adamic.tech"
+zone_name = "skidder.pw"
 
 [observability]
 [observability.logs]
